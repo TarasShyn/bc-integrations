@@ -1,0 +1,19 @@
+integrations.yml
+  s_01f6c13b6e59b3::t_6a7e180f433a54 531-535
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1bd44eed47de15bd7792f5d6f9f66b0b7b2dffe7",
+  "prompts": {},
+  "sessions": {
+    "s_01f6c13b6e59b3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "03d2a30d-61a5-43f9-9125-ea76ca82f1b9",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Taras Shynkarenko <taras.shinkarenko@gmail.com>"
+    }
+  }
+}
